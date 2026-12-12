@@ -174749,7 +174749,7 @@ inning,half,team,opponent,batter,outs,base_state,event,description,batter_reache
 4,bottom,Cincinnati Reds,Los Angeles Dodgers,Tyler Stephenson,0,empty,Flyout,Tyler Stephenson flies out to shortstop Mookie Betts.,False,False,False,False,False,2026-09-16,824467
 4,bottom,Cincinnati Reds,Los Angeles Dodgers,Eugenio Suárez,1,empty,Hit By Pitch,Eugenio Suárez hit by pitch.,True,False,False,False,True,2026-09-16,824467
 4,bottom,Cincinnati Reds,Los Angeles Dodgers,Juan Brito,1,1st,Single,Juan Brito singles on a ground ball to right fielder Kyle Tucker. Eugenio Suárez to 2nd.,True,True,False,False,True,2026-09-16,824467
-4,bottom,Cincinnati Reds,Los Angeles Dodgers,JJ Bleday,1,1st_2nd,Double Play,"JJ Bleday lines into a double play, first baseman Freddie Freeman to shortstop Mookie Betts to first baseman Freddie Freeman. Eugenio Suárez out at 2nd.",False,False,False,False,False,2026-09-16,824467
+4,bottom,Cincinnati Reds,Los Angeles Dodgers,JJ Bleday,1,1st_2nd,Double Play,"JJ Bleday lines into a double play, first baseman Freddie Freeman to shortstop Mookie Betts. Eugenio Suárez out at 2nd.",False,False,False,False,False,2026-09-16,824467
 5,top,Los Angeles Dodgers,Cincinnati Reds,Tommy Edman,0,empty,Walk,Tommy Edman walks.,True,False,False,False,True,2026-09-16,824467
 5,top,Los Angeles Dodgers,Cincinnati Reds,Mookie Betts,0,1st,Walk,Mookie Betts walks. Tommy Edman to 2nd.,True,True,False,False,True,2026-09-16,824467
 5,top,Los Angeles Dodgers,Cincinnati Reds,Will Smith,0,1st_2nd,Flyout,Will Smith flies out to right fielder Juan Brito.,False,False,False,False,False,2026-09-16,824467
